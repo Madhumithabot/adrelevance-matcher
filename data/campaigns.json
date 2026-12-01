@@ -1,0 +1,76 @@
+[
+  {
+    "id": "c1",
+    "name": "Running shoes launch",
+    "description": "Lightweight cushioned running shoes for marathon training and trail running sneakers",
+    "keywords": [
+      "running shoes",
+      "marathon",
+      "sneakers",
+      "trail running"
+    ]
+  },
+  {
+    "id": "c2",
+    "name": "Laptop back-to-school sale",
+    "description": "Apple MacBook and ultrabook laptops with long battery life for students and developers",
+    "keywords": [
+      "laptop",
+      "macbook",
+      "battery life",
+      "ultrabook"
+    ]
+  },
+  {
+    "id": "c3",
+    "name": "Southeast Asia beach holidays",
+    "description": "Affordable beach holidays and island travel packages in Southeast Asia including Bali resorts",
+    "keywords": [
+      "beach holidays",
+      "bali",
+      "travel packages",
+      "resort"
+    ]
+  },
+  {
+    "id": "c4",
+    "name": "Cashback credit card",
+    "description": "Cashback credit cards and personal finance tips to build a better credit score",
+    "keywords": [
+      "credit card",
+      "cashback",
+      "credit score"
+    ]
+  },
+  {
+    "id": "c5",
+    "name": "Electric vehicles",
+    "description": "Electric vehicles, home EV charging and Tesla alternatives with long battery range",
+    "keywords": [
+      "electric vehicle",
+      "ev charging",
+      "battery range",
+      "tesla"
+    ]
+  },
+  {
+    "id": "c6",
+    "name": "Eco commuting (paraphrased, little word overlap)",
+    "description": "Cut your daily commute costs and carbon footprint with zero emission cars",
+    "keywords": [
+      "zero emission",
+      "commute",
+      "carbon footprint"
+    ]
+  },
+  {
+    "id": "c7",
+    "name": "Home fitness (paraphrased, little word overlap)",
+    "description": "Get fit at home with gentle low impact exercise for stress relief",
+    "keywords": [
+      "exercise",
+      "stress relief",
+      "low impact"
+    ]
+  }
+]
